@@ -1,0 +1,55 @@
+MIT License
+
+Copyright (c) 2026 Tiagoworks
+Copyright (c) Forrest Chang (forrestchang/andrej-karpathy-skills, MIT)
+Copyright (c) Matt Pocock (mattpocock/skills, MIT)
+Copyright (c) Jesse Vincent / obra (obra/superpowers, MIT)
+Copyright (c) 2026 Currents Software Inc. (currents-dev/playwright-best-practices-skill, MIT)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+======================================================================
+Atribuições e modificações realizadas
+======================================================================
+
+Esta skill unificada (`programar-e-planejar`, v2.2.0) consolida e adapta os seguintes materiais sob licença MIT:
+
+1. andrej-karpathy-skills (Forrest Chang, inspirado em notas de Andrej Karpathy)
+   - Repositório: https://github.com/forrestchang/andrej-karpathy-skills
+   - Licença original: MIT
+   - Modificações: traduzida, reorganizada e integrada em `SKILL.md` e `references/disciplina-de-codigo-cirurgico.md` para carregamento modular sob demanda.
+
+2. grilling (Matt Pocock)
+   - Repositório: https://github.com/mattpocock/skills
+   - Licença original: MIT
+   - Modificações: traduzida, reorganizada e integrada em `SKILL.md` e `references/sabatina-de-requisitos.md` para carregamento modular sob demanda.
+
+3. superpowers (Jesse Vincent / obra)
+   - Repositório: https://github.com/obra/superpowers
+   - Licença original: MIT
+   - Modificações: traduzida, reorganizada e integrada em `SKILL.md` e `references/planejamento-tdd-e-execucao.md` para carregamento modular sob demanda.
+
+4. playwright-best-practices-skill (Currents Software Inc.)
+   - Repositório: https://github.com/currents-dev/playwright-best-practices-skill
+   - Licença original: MIT
+   - Modificações: sintetizados e traduzidos para português do Brasil padrões E2E anti-flake (locators semânticos, web-first assertions, isolamento e trace) em `references/planejamento-tdd-e-execucao.md`.
+
+5. Portais internos e plataformas (`references/portais-internos-e-plataformas.md`)
+   - Autoria própria: Tiagoworks (MIT).
+   - Nota de transparência: conteúdo redigido de forma autoral sobre práticas abertas de Internal Developer Portals (IDPs), sem derivação de `port-labs/port-skills`.
