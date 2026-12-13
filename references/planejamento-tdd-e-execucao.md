@@ -17,7 +17,7 @@ Cada comportamento crítico ou correção de bug só avança de fase quando o po
 
 - **Unitários:** cubra regras de negócio puras, transformações de dados, validações e casos de borda sem depender de rede ou banco.
 - **Integração e contrato:** valide fronteiras críticas contra banco de dados, filas ou contratos reais de API para detectar incompatibilidades de schema, query e serialização.
-- **E2E (ex.: Playwright):** reserve exclusivamente para os fluxos críticos de negócio ponta a ponta (como login, checkout ou criação do recurso principal), sem invadir a camada de QA visual de `criar-site-e-app`.
+- **E2E (ex.: Playwright):** reserve exclusivamente para os fluxos críticos de negócio ponta a ponta (como login, checkout ou criação do recurso principal), sem invadir a camada de QA visual de `criar-sites-e-web-apps`.
 
 ## E2E anti-flake (Playwright)
 
@@ -28,7 +28,7 @@ Cada comportamento crítico ou correção de bug só avança de fase quando o po
 
 ## Fronteira de migrações de banco de dados
 
-Para migrações SQL zero-downtime (*expand-contract*, `lock_timeout`, `CREATE INDEX CONCURRENTLY`, RLS e pooling), delegue para `construir-backend`; mantenha aqui apenas planos de migração de código, contratos internos e suítes TDD/E2E.
+Para migrações SQL zero-downtime (*expand-contract*, `lock_timeout`, `CREATE INDEX CONCURRENTLY`, RLS e pooling), delegue para `construir-backend-e-apis`; mantenha aqui apenas planos de migração de código, contratos internos e suítes TDD/E2E.
 
 ## Estrutura de cada etapa
 

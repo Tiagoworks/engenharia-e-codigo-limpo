@@ -1,6 +1,6 @@
 ---
-name: programar-e-planejar
-description: "Acione automaticamente quando o usuário pedir para planejar, sabatinar requisitos técnicos, refatorar código legado, corrigir bugs com diff cirúrgico, aplicar TDD ou testes E2E (Playwright) ou desenhar portais internos de engenharia (IDPs), mesmo sem citar a skill. Não acione para construir ou arquitetar backend, APIs, autenticação, PostgreSQL/bancos de dados, Firebase/Supabase/Cloudflare, pagamentos/webhooks ou filas (construir-backend), design visual de telas (criar-site-e-app), copy de marketing (escrever-e-vender), observabilidade de skills (organizar-e-melhorar), auditoria massiva multi-ciclo de projeto inteiro (cyclic-worker-team), ideação aberta antes de fechar escopo (work-brainstorm) ou perguntas curtas sem código."
+name: engenharia-e-codigo-limpo
+description: "Acione automaticamente quando o usuário pedir para planejar, sabatinar requisitos técnicos, refatorar código legado, corrigir bugs com diff cirúrgico, aplicar TDD ou testes E2E (Playwright) ou desenhar portais internos de engenharia (IDPs), mesmo sem citar a skill. Não acione para construir ou arquitetar backend, APIs, autenticação, PostgreSQL/bancos de dados, Firebase/Supabase/Cloudflare, pagamentos/webhooks ou filas (construir-backend-e-apis), design visual de telas (criar-sites-e-web-apps), copy de marketing (copy-de-vendas-e-conversao), observabilidade de skills (coordenar-projetos-e-decisoes), auditoria massiva multi-ciclo de projeto inteiro (cyclic-worker-team), ideação aberta antes de fechar escopo (work-brainstorm) ou perguntas curtas sem código."
 license: MIT
 metadata:
   author: Tiagoworks
@@ -26,7 +26,7 @@ metadata:
 
 # Engenharia e planejamento
 
-Conduza a tarefa do requisito até a entrega verificada, aplicando sabatina de requisitos, planejamento com TDD, edições cirúrgicas em código existente e desenho de portais internos de engenharia (IDPs). Para construção ou arquitetura de backend, APIs, bancos de dados, BaaS, edge/serverless, pagamentos e mensageria, delegue para `construir-backend`; para auditoria e endurecimento multi-ciclo de projeto inteiro com subagentes, delegue para `cyclic-worker-team`; para ideação aberta antes de fechar escopo, delegue para `work-brainstorm`.
+Conduza a tarefa do requisito até a entrega verificada, aplicando sabatina de requisitos, planejamento com TDD, edições cirúrgicas em código existente e desenho de portais internos de engenharia (IDPs). Para construção ou arquitetura de backend, APIs, bancos de dados, BaaS, edge/serverless, pagamentos e mensageria, delegue para `construir-backend-e-apis`; para auditoria e endurecimento multi-ciclo de projeto inteiro com subagentes, delegue para `cyclic-worker-team`; para ideação aberta antes de fechar escopo, delegue para `work-brainstorm`.
 
 ## Critérios binários de roteamento e parada
 
