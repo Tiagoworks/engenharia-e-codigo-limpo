@@ -1,5 +1,7 @@
 # Portais internos e plataformas
 
+**Quando usar:** desenho ou revisão de portais internos de engenharia (IDP), catálogos de serviços, blueprints GitOps, ações self-service com RBAC ou scorecards.
+
 ## Fundamentos de modelagem
 
 1. **Entidades mínimas e vivas:** comece com 4 a 6 blueprints iniciais (`Serviço`, `Repositório`, `Ambiente`, `Time`, `Deploy`) alimentados automaticamente via Git e pipelines de CI, evitando cadastro manual que perde validade rápido.

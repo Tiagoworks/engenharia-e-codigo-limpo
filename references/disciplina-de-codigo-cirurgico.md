@@ -1,5 +1,7 @@
 # Disciplina de código cirúrgico
 
+**Quando usar:** correção de bugs, refatoração de código legado, remoção de débito técnico, revisão de diff/PR ou prevenção de over-engineering.
+
 ## As quatro regras operacionais
 
 1. **Pensar antes de codar:** explicite premissas, incertezas e alternativas antes de editar arquivos. Se um requisito tiver duas leituras plausíveis com impacto técnico, exponha a dúvida em vez de adivinhar em silêncio.

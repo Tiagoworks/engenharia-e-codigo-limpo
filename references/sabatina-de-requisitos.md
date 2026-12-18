@@ -1,5 +1,7 @@
 # Sabatina de requisitos
 
+**Quando usar:** escopo aberto, premissas implícitas, decisões de arquitetura com trade-offs ou fechamento de especificação técnica antes de codar.
+
 ## Protocolo de questionamento
 
 Use esta condução antes de desenhar ou implementar quando a proposta ainda estiver aberta ou com premissas implícitas:

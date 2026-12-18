@@ -1,5 +1,7 @@
 # Planejamento, TDD e execução
 
+**Quando usar:** features multi-etapa, migrações críticas, criação/reparo de testes unitários (TDD), testes de integração ou E2E anti-flake em Playwright.
+
 ## Os três portões binários de TDD
 
 Cada comportamento crítico ou correção de bug só avança de fase quando o portão anterior fecha:

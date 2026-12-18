@@ -1,6 +1,6 @@
 ---
 name: engenharia-e-codigo-limpo
-description: "Acione automaticamente quando o usuário pedir para planejar, sabatinar requisitos técnicos, refatorar código legado, corrigir bugs com diff cirúrgico, aplicar TDD ou testes E2E (Playwright) ou desenhar portais internos de engenharia (IDPs), mesmo sem citar a skill. Não acione para construir ou arquitetar backend, APIs, autenticação, PostgreSQL/bancos de dados, Firebase/Supabase/Cloudflare, pagamentos/webhooks ou filas (construir-backend-e-apis), design visual de telas (criar-sites-e-web-apps), copy de marketing (copy-de-vendas-e-conversao), observabilidade de skills (coordenar-projetos-e-decisoes), auditoria massiva multi-ciclo de projeto inteiro (cyclic-worker-team), ideação aberta antes de fechar escopo (work-brainstorm) ou perguntas curtas sem código."
+description: "Skill Agent Engenharia e Código Limpo: conduz o desenvolvimento diário de software da validação de requisitos ao código limpo, seguro e testado. Acione para planejar, refatorar, corrigir bugs com diff cirúrgico, aplicar TDD/Playwright ou desenhar IDPs. Otimizada para economia de janela de contexto (carregamento progressivo). Não use para backend completo (construir-backend-e-apis) nem UI."
 license: MIT
 metadata:
   author: Tiagoworks
@@ -33,6 +33,18 @@ Conduza a tarefa do requisito até a entrega verificada, aplicando sabatina de r
 - **Pular sabatina:** se escopo, arquivos-alvo e critérios de aceite já estiverem fechados, vá direto para planejamento ou edição sem abrir rodada de perguntas.
 - **Parar antes de editar:** interrompa antes de modificar qualquer arquivo diante de `>= 2` leituras conflitantes com impacto técnico ou de qualquer ação destrutiva sem aprovação explícita.
 - **Portão de conclusão:** nunca marque a tarefa como concluída sem um comando de verificação limpo (testes, typecheck, lint ou build) ou registro explícito de ausência de runtime para executar a checagem.
+
+## Execução agêntica adaptativa
+
+Antes de planejar ou editar código, avalie os 4 pontos de análise objetivos abaixo. **Regra de decisão:** se **1 ou mais** critérios forem verdadeiros, execute no **Modo em Etapas**; só use **Modo Direto** se **TODOS** forem falsos.
+
+1. Altera 2 ou mais arquivos, interfaces públicas ou esquema de banco de dados.
+2. O requisito tem ambiguidade técnica ou risco relevante de regressão.
+3. Exige criar ou atualizar testes automatizados (TDD ou E2E Playwright).
+4. Envolve segurança, autenticação/autorização (RBAC) ou migração crítica.
+
+- **Modo Direto (1 passada):** todos os critérios acima falsos (correção isolada em 1 arquivo, refatoração local ou tarefa com escopo fechado e sem risco de regressão). Pule a sabatina, carregue apenas a referência pertinente, faça o diff cirúrgico e rode a validação enxuta.
+- **Modo em Etapas (gates `PASS`/`CORRIGIR`):** 1 ou mais critérios verdadeiros. Divida em etapas dinâmicas com gates binários (`PASS`/`CORRIGIR`) cobrindo contrato de escopo, testes (Red/Green/Refactor ou E2E Playwright) e revisão de diff. Se um gate reprovar, execute loop cirúrgico apenas na etapa reprovada até fechar `PASS`.
 
 ## Fluxo de trabalho por etapa
 
